@@ -146,8 +146,12 @@ All Fig. results provided in `/docs`.
 
 # Citation
 ```
-Khare, P. (2025). Pan–Tilt Backlash-Aware Stereo Calibration System (ILA-OOE).
-GitHub: https://github.com/00PrabalK00/Pan-Tilt-Calib
+If you use this work, please cite:
+
+Khare, P., & Babu, S. (2025). *Pan–Tilt Backlash-Aware Stereo Calibration System (ILA-OOE).*  
+GitHub Repository: https://github.com/00PrabalK00/Pan-Tilt-Calib  
+Developed by **Prabal Khare**, VIT Chennai, 2025  
+and **Siddharth Babu**, VIT Chennai, 2025
 ```
 
 Zenodo DOI will be added after release.
