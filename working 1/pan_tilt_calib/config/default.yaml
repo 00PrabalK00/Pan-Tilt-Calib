@@ -1,0 +1,42 @@
+# Camera and sim parameters
+camera:
+  fx: 700.0
+  fy: 700.0
+  cx: 320.0
+  cy: 240.0
+  width: 640
+  height: 480
+
+baseline: 0.12         # m (not used in MVP visuals)
+plane_z: 4.0           # m, synthetic scene plane
+
+rates:
+  sim_hz: 30
+  ekf_hz: 50
+  ui_hz: 30
+
+noise:
+  gyro_white: 0.005        # rad/s
+  gyro_bias_rw: 1.0e-5     # rad/s per sqrt(step)
+  vis_ang_deg: 0.05        # std dev of “visual angle” measurement
+  laser_px: 0.3            # px
+  offset_rw: 2.0e-4        # rad/step (pan)
+  offset_rw_tilt: 2.0e-4   # rad/step (tilt)
+
+laser:
+  interval_frames: 50
+
+backlash:
+  deadband_deg: 0.3
+
+trajectories:
+  pan_sweep_deg: 45.0
+  tilt_sweep_deg: 20.0
+  duration_sec: 120.0
+  reversals: 3
+
+viz:
+  save_images_every_n: 0   # 0 disables image saving
+  rolling_seconds: 20.0
+
+seed: 7
